@@ -1,4 +1,4 @@
-Finds single source shortest path from source vertex.
+Finds pagerank of all vertices.
 
 <br>
 
