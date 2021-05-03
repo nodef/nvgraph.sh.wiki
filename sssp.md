@@ -3,12 +3,13 @@ Finds single source shortest path from source vertex.
 <br>
 
 ```bash
-$ nvgraph sssp <input> [options]
+$ nvgraph sssp "input" [options]
 # input: path of input graph (.mtx)
 # -o, --output: path of output file (.json, .yaml)
 # -r, --repeat: call nvgraph function multiple times [1]
 # -f, --full:   write full results to output file [false]
 # -s, --source: source vertex [1]
+# → returns distances
 ```
 
 ```bash

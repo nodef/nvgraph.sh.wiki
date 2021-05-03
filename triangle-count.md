@@ -3,11 +3,12 @@ Counts triangles in undirected, lower triangular graph.
 <br>
 
 ```bash
-$ nvgraph triangle-count <input> [options]
+$ nvgraph triangle-count "input" [options]
 # input: path of input graph (.mtx)
 # -o, --output: path of output file (.json, .yaml)
 # -r, --repeat: call nvgraph function multiple times [1]
 # -f, --full:   write full results to output file [false]
+# → returns count
 ```
 
 ```bash

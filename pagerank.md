@@ -3,7 +3,7 @@ Finds pagerank of all vertices.
 <br>
 
 ```bash
-$ nvgraph pagerank <input> [options]
+$ nvgraph pagerank "input" [options]
 # input: path of input graph (.mtx)
 # -o, --output: path of output file (.json, .yaml)
 # -r, --repeat: call nvgraph function multiple times [1]
@@ -11,6 +11,7 @@ $ nvgraph pagerank <input> [options]
 # -a, --alpha:     damping factor [0.85]
 # -t, --tolerance: convergence error [1e-6]
 # -i, --max_iter:  max number of rounds [500]
+# → returns ranks
 ```
 
 ```bash
